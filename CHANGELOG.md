@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.35.1](https://github.com/ArcReel/ArcReel/compare/v0.35.0...v0.35.1) (2026-11-01)
+
+
+### 📚 文档
+
+* 明确素材存储与供应商关联的设计边界 ([#3581](https://github.com/ArcReel/ArcReel/issues/3581)) ([edbfbac](https://github.com/ArcReel/ArcReel/commit/edbfbac50aa064f94da4af381ca603bc5f17ba93))
+
 ## [0.35.0](https://github.com/ArcReel/ArcReel/compare/v0.34.0...v0.35.0) (2026-11-01)
 
 
